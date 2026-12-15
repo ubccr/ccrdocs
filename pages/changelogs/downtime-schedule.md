@@ -9,7 +9,7 @@ Please note: This schedule can, and likely will change, to respond to vendor sof
 
 **Schedule of Maintenance Downtimes & Links to Details About Each Planned Outage:**
 
-12/29/26 - [December 2026 Details](2026.md#december-2026-downtime) - CANCELED  
+12/29/26 - [December 2026 Details](2026.md#december-2026-downtime)  
 
 1/19/27 - [January 2027 Details](2027.md#january-2027-downtime)  
 
